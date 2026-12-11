@@ -1,0 +1,4 @@
+$kind: collection
+description: "Postman collection for the Vehicle Shop & Rental API. Run the app first, then run the folders in order: Categories, Vehicles, Users, Carts, Cart Items, Orders, Order Details, Rentals. The create requests use id 1 for related items."
+variables:
+  baseUrl: http://localhost:8080

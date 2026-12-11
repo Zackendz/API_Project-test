@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 67332db2-dfef-46b6-8f75-17442519c55d
+
+cloudResources:
+  collections:
+    ../postman/collections/Vehicle Shop & Rental API: 53117da7-12c5-4df1-9c85-762d4354ffe2
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/

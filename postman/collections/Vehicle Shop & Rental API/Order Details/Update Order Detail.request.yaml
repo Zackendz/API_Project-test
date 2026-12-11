@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{baseUrl}}/api/order-details/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "quantity": 2,
+      "unitPrice": 150000,
+      "order": {
+        "id": 1
+      },
+      "vehicle": {
+        "id": 1
+      }
+    }
+scripts:
+  - type: afterResponse
+    code: pm.test("Status is 200", function () { pm.response.to.have.status(200); });
+    language: text/javascript
+order: 4000

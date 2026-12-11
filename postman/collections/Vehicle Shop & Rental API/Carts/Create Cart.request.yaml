@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/carts"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "createdAt": "2026-12-11",
+      "status": "ACTIVE",
+      "user": {
+        "id": 1
+      }
+    }
+scripts:
+  - type: afterResponse
+    code: pm.test("Status is 201", function () { pm.response.to.have.status(201); });
+    language: text/javascript
+order: 3000
